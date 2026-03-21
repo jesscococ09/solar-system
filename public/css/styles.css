@@ -1,3 +1,55 @@
 body {
+    background: linear-gradient(to bottom, #000814, #001d3d);
+    color: white;
     text-align: center;
+}
+
+img {
+    border-radius: 12px;
+    display: block;
+    margin: 20px auto;
+    max-width: 80%;
+}
+
+.card {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    background-color: rgba(255,255,255,0.05);
+    color: white;
+}
+
+.nav-link:hover {
+    color: #ffd700 !important;
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+
+.dropdown-menu {
+    background-color: #1a1a1a;
+}
+
+.container-fluid .col {
+    margin: 10px;
+}
+
+h2 {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.text-body-secondary {
+    color: white !important;
+}
+
+.card p,
+.card div {
+    padding: 5px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
 }
